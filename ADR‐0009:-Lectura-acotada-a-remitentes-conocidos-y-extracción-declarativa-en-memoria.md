@@ -1,4 +1,4 @@
-# ADR-0010: Lectura acotada a remitentes conocidos y extracción declarativa en memoria
+# ADR-0009: Lectura acotada a remitentes conocidos y extracción declarativa en memoria
 
 - **Estado:** Propuesto
 - **Drivers de entrada:** Analisis-Inicial-y-Drivers.md e Iteracion-2.md. CU-03. Otros: QA-9, QA-8, QA-7, QA-12, R-4, R-6.
