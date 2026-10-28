@@ -10,6 +10,7 @@
 
 <details>
 <summary><b>Iteración 2</b></summary>
+
   * [[ADR‐0005: Modelo canónico de núcleo y detalle versionado con adaptador por proveedor]]
   * [[ADR‐0006: Contrato común de mensajes con idempotencia en cada consumidor]]
   * [[ADR‐0007: Tabiques por proveedor con circuit breaker y stream de apartados]]
