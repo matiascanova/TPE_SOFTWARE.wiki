@@ -27,14 +27,14 @@
 <details>
 <summary><b>Iteración 4</b></summary>
 
-  * [[ADR-0011: API REST única para web y móvil, con un recurso por vista del panel]]
-  * [[ADR-0012: Punto único de autorización contra la base relacional, con denegación por defecto y registro antes de responder]]
-  * [[ADR-0013: Un único origen de escritura por reserva, con desvinculación para editar una reserva de proveedor]]
+  * [[ADR‐0011: API REST única para web y móvil, con un recurso por vista del panel]]
+  * [[ADR‐0012: Punto único de autorización contra la base relacional, con denegación por defecto y registro antes de responder]]
+  * [[ADR‐0013: Un único origen de escritura por reserva, con desvinculación para editar una reserva de proveedor]]
 </details>
 
 <details>
 <summary><b>Iteración 5</b></summary>
 
-  * [[ADR-0014: Una región con tres zonas, almacenes con réplica sincrónica y failover automático]]
-  * [[ADR-0015: Contenedores en un orquestador gestionado, con los almacenes como servicios gestionados]]
+  * [[ADR‐0014: Una región con tres zonas, almacenes con réplica sincrónica y failover automático]]
+  * [[ADR‐0015: Contenedores en un orquestador gestionado, con los almacenes como servicios gestionados]]
 </details>
