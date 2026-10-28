@@ -19,9 +19,9 @@
 <details>
 <summary><b>Iteración 3</b></summary>
 
-  * [[ADR-0008: Revocación del acceso al correo como cambio de estado verificado antes de cada lectura]]
-  * [[ADR-0009: Lectura acotada a remitentes conocidos y extracción declarativa en memoria]]
-  * [[ADR-0010: Aviso del proveedor con sondeo de respaldo planificado por cercanía del viaje]]
+  * [[ADR‐0008: Revocación del acceso al correo como cambio de estado verificado antes de cada lectura]]
+  * [[ADR‐0009: Lectura acotada a remitentes conocidos y extracción declarativa en memoria]]
+  * [[ADR‐0010: Aviso del proveedor con sondeo de respaldo planificado por cercanía del viaje]]
 </details>
 
 <details>
